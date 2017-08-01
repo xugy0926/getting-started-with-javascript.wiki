@@ -1,3 +1,5 @@
+Git 是目前世界上被最广泛使用的现代软件版本管理系统。Github是目前世界上最大的开源社区，如果你想利用好Github，Git是你必须要掌握的工具。
+
 [git简易指南](http://rogerdudler.github.io/git-guide/index.zh.html)
 
 这个教程很简单，快速帮你了解git，13页PPT形式的内容就说明了git最基本的操作精华。
