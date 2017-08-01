@@ -31,10 +31,10 @@ Xcode的Command Line Tools安装成功后，Git也意味着安装成功了。
 
 ![](https://raw.githubusercontent.com/wiki/xugy0926/getting-started-with-javascript/git-check.png)
 
-###### windows
+#### windows
 下载 Git SCM, https://git-scm.com/download/win
 
-###### Linux
+#### Linux
 
 在终端输入
 ```
