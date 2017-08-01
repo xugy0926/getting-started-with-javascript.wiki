@@ -67,7 +67,13 @@ git clone git@github.com:xugy0926/getting-started-with-javascript.git
 1. 你可以修改getting-started-with-javascript里面的文件。
 2. 你也可以添加一张图片或一个文件。
 
-#### 3. 第一次把改动在本地做一次提交
+#### 3. 第一次查看你改动的文件
+
+```
+git status
+```
+
+#### 4. 第一次把改动在本地做一次提交
 
 ```
 // 把修改过的文件做全部的添加
@@ -77,7 +83,7 @@ git add -A
 git commit -m "代码提交的日志信息"
 ```
 
-#### 4. 第一次把提交都本地仓库的代码推送到远程（服务器）仓库
+#### 5. 第一次把提交都本地仓库的代码推送到远程（服务器）仓库
 
 ```
 git push origin master
@@ -87,7 +93,7 @@ git push origin master
 因为git@github.com:xugy0926/getting-started-with-javascript.git项目是我的，所以你推送一定会失败。
 如果你想推送成功，你可以尝试在github上自己新建一个项目来试验上面的动作。
 
-#### 5. 第一次在github上创建一个项目
+#### 6. 第一次在github上创建一个项目
 
 进入github.com，点击new repository
 
