@@ -1,14 +1,13 @@
 Git 是目前世界上被最广泛使用的现代软件版本管理系统。Github是目前世界上最大的开源社区，如果你想利用好Github，Git是你必须要掌握的工具。
 
-[git简易指南](http://rogerdudler.github.io/git-guide/index.zh.html)
-
-这个教程很简单，快速帮你了解git，13页PPT形式的内容就说明了git最基本的操作精华。
+[git简易指南](http://rogerdudler.github.io/git-guide/index.zh.html)，这个教程很简单，快速帮你了解git，13页PPT形式的内容就说明了git最基本的操作精华。
 
 ## 第一次安装 Git
 
 #### Mac
 
 你既然是mac电脑，别急于单独安装git。
+
 Mac电脑自带Xcode开发软件，Xcode有一款工具叫Command Line Tools(Xcode默认不带这个工具)。所以我们先安装Xcode的Command Line Tools即可。
 
 打开Mac的终端
