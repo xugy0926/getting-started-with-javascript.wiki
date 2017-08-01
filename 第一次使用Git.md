@@ -4,17 +4,21 @@ Git 是目前世界上被最广泛使用的现代软件版本管理系统。Gith
 
 这个教程很简单，快速帮你了解git，13页PPT形式的内容就说明了git最基本的操作精华。
 
-## 安装 Git
+## 第一次安装 Git
 
 #### Mac
 
 你既然是mac电脑，别急于单独安装git。
 Mac电脑自带Xcode开发软件，Xcode有一款工具叫Command Line Tools(Xcode默认不带这个工具)。所以我们先安装Xcode的Command Line Tools即可。
 
-打开Mac的终端。输入：
+打开Mac的终端
+![](https://raw.githubusercontent.com/wiki/xugy0926/getting-started-with-javascript/terminal.png)
+
+并输入下面指令
 ```
 xcode-select --install
 ```
+
 ![](https://raw.githubusercontent.com/wiki/xugy0926/getting-started-with-javascript/xcode-select-install.png)
 
 如何判断xcode的Command Line Tools呢？
@@ -43,7 +47,7 @@ sudo apt-get install git
 git --version
 ```
 
-## 上手
+## 第一次上手
 
 #### 1. 第一次克隆一个项目到你的电脑上
 
