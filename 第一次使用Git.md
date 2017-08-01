@@ -99,3 +99,5 @@ git push origin master
 进入github.com，点击new repository
 
 ![](https://raw.githubusercontent.com/wiki/xugy0926/getting-started-with-javascript/new-repository.png)
+
+项目创建以后，你可以用你自己的项目重复1-5的步骤。
