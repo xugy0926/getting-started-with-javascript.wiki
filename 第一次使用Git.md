@@ -123,3 +123,16 @@ Warning: Permanently added the RSA host key for IP address '#{Some IP address}' 
 ![](https://raw.githubusercontent.com/wiki/xugy0926/getting-started-with-javascript/new-repository.png)
 
 项目创建以后，你可以用你自己的项目重复步骤1-5的操作。
+
+## 结束语
+
+如果前面的步骤你都走通了，说明你对于Git最基本的操作已经可以搞定了。
+
+基本操作
+- 从Github上克隆一个项目到本地。 `git clone url`
+- 修改项目。 
+- 添加修改到本地。`git add -A`
+- 提交修改到本地。`git commit -m "some logo"`
+- 推送提交到远程。 `git push origin master`
+
+善用Github对我们学习和工作非常有用，除了学习编程之外，还可以把Github当做存文档的远程硬盘，你不妨试试把自己的日记也放在Github上来存。
