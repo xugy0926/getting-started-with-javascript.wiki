@@ -71,12 +71,16 @@ Warning: Permanently added the RSA host key for IP address '#{Some IP address}' 
 
 #### 2. 第一次改动
 
-1. 你可以修改getting-started-with-javascript里面的文件。
+1. 你可以修改项目getting-started-with-javascript里面的文件。
 2. 你也可以添加一张图片或一个文件。
 
 #### 3. 第一次查看你改动的文件
 
 ```
+// 确保你当前的终端进入到了项目getting-started-with-javascript
+cd getting-started-with-javascript
+
+// 查看文件的变化状态
 git status
 ```
 
