@@ -51,7 +51,7 @@ git --version
 #### 1. 第一次克隆一个项目到你的电脑上
 
 ```
-// 创建一个文件夹my_project
+// 创建一个工作用的文件夹，命名为my_project。这样做的目的是把你从git上下载下来的项目都规整到文件夹my_project里。
 mkdir my_project 
 
 // 进入文件夹my_project 
