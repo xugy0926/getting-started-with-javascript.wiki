@@ -14,7 +14,7 @@ Mac电脑自带Xcode开发软件，Xcode有一款工具叫Command Line Tools(Xco
 
 打开Mac的终端, 并输入下面指令
 ```
-xcode-select --install
+> xcode-select --install
 ```
 
 ![](https://raw.githubusercontent.com/wiki/xugy0926/getting-started-with-javascript/xcode-select-install.png)
@@ -37,12 +37,12 @@ Xcode的Command Line Tools安装成功后，Git也意味着安装成功了。
 
 在终端输入
 ```
-sudo apt-get install git
+> sudo apt-get install git
 ```
 
 安装成功后，执行下面命令检查git的安装状态。
 ```
-git --version
+> git --version
 ```
 
 ## 第一次上手
@@ -51,13 +51,13 @@ git --version
 
 ```
 // 创建一个工作用的文件夹，命名为my_project。这样做的目的是把你从git上下载下来的项目都规整到文件夹my_project里。
-mkdir my_project 
+> mkdir my_project 
 
 // 进入文件夹my_project 
-cd my_project
+> cd my_project
 
 // 开始克隆项目    
-git clone https://github.com/xugy0926/getting-started-with-javascript.git
+> git clone https://github.com/xugy0926/getting-started-with-javascript.git
 ```
 
 克隆成功后，在文件夹my_project下就会有一个项目文件夹getting-started-with-javascript。
@@ -88,28 +88,28 @@ Warning: Permanently added the RSA host key for IP address '#{Some IP address}' 
 
 ```
 // 确保你当前的终端进入到了项目getting-started-with-javascript
-cd getting-started-with-javascript
+> cd getting-started-with-javascript
 
 // 查看文件的变化状态
-git status
+> git status
 ```
 
 #### 4. 第一次把改动在本地做一次提交
 
 ```
 // 把修改过的文件做全部的添加
-git add -A
+> git add -A
 
 // 把被添加的文件做本地提交
-git commit -m "代码提交的日志信息"
+> git commit -m "代码提交的日志信息"
 
--m 后面一定要带一段双引号的描述内容。这段描述你可以任意写，目的是说明你这次提交的日志信息。
+// -m 后面一定要带一段双引号的描述内容。这段描述你可以任意写，目的是说明你这次提交的日志信息。
 ```
 
 #### 5. 第一次把提交都本地仓库的代码推送到远程（服务器）仓库
 
 ```
-git push origin master
+> git push origin master
 ```
 
 注意：
