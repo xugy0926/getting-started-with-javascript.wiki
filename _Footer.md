@@ -1,0 +1,1 @@
+[新生大学](https://xinshengdaxue.com)
