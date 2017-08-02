@@ -74,10 +74,6 @@ Warning: Permanently added the RSA host key for IP address '#{Some IP address}' 
 ```
 这是因为你本地电脑没有和github建立安全的链接。使用ssh连接配置请参考https://help.github.com/articles/connecting-to-github-with-ssh/
 
-git clone 
-
-![](https://raw.githubusercontent.com/wiki/xugy0926/getting-started-with-javascript/git-check.png)
-
 #### 2. 第一次改动
 
 1. 你可以修改项目getting-started-with-javascript里面的文件。
