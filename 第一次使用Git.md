@@ -58,16 +58,25 @@ mkdir my_project
 cd my_project
 
 // 开始克隆项目    
-git clone git@github.com:xugy0926/getting-started-with-javascript.git
+git clone https://github.com/xugy0926/getting-started-with-javascript.git
 ```
+注意：
+
+git clone的时候要使用https的url。不建议用ssh那个地址。
+
+![](https://raw.githubusercontent.com/wiki/xugy0926/getting-started-with-javascript/https-clone-url.png)
 
 克隆成功后，在文件夹my_project下就会有一个项目文件夹getting-started-with-javascript。
 
-如果你clone项目时出现下面的错误提示
+如果你真的要用ssh那个url，可能会出现下面的错误提示
 ```
 Warning: Permanently added the RSA host key for IP address '#{Some IP address}' to the list of known hosts.
 ```
-请参考https://help.github.com/articles/connecting-to-github-with-ssh/
+这是因为你本地电脑没有和github建立安全的链接。使用ssh连接配置请参考https://help.github.com/articles/connecting-to-github-with-ssh/
+
+git clone 
+
+![](https://raw.githubusercontent.com/wiki/xugy0926/getting-started-with-javascript/git-check.png)
 
 #### 2. 第一次改动
 
