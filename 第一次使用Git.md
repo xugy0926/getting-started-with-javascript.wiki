@@ -10,10 +10,9 @@ Git 是目前世界上被最广泛使用的现代软件版本管理系统。Gith
 
 Mac电脑自带Xcode开发软件，Xcode有一款工具叫Command Line Tools(Xcode默认不带这个工具)。所以我们先安装Xcode的Command Line Tools即可。
 
-打开Mac的终端
 ![](https://raw.githubusercontent.com/wiki/xugy0926/getting-started-with-javascript/terminal.png)
 
-并输入下面指令
+打开Mac的终端, 并输入下面指令
 ```
 xcode-select --install
 ```
