@@ -60,15 +60,17 @@ cd my_project
 // 开始克隆项目    
 git clone https://github.com/xugy0926/getting-started-with-javascript.git
 ```
-注意：
-
-git clone的时候要使用https的url。不建议用ssh那个地址。
-
-![](https://raw.githubusercontent.com/wiki/xugy0926/getting-started-with-javascript/https-clone-url.png)
 
 克隆成功后，在文件夹my_project下就会有一个项目文件夹getting-started-with-javascript。
 
-如果你真的要用ssh那个url，可能会出现下面的错误提示
+【注意】
+
+git clone的时候请使用https的url。不建议用ssh那个地址。
+
+![](https://raw.githubusercontent.com/wiki/xugy0926/getting-started-with-javascript/https-clone-url.png)
+
+
+如果你真的要用ssh那个url，可能会出现下面的错误提示。
 ```
 Warning: Permanently added the RSA host key for IP address '#{Some IP address}' to the list of known hosts.
 ```
@@ -76,10 +78,14 @@ Warning: Permanently added the RSA host key for IP address '#{Some IP address}' 
 
 #### 2. 第一次改动
 
-1. 你可以修改项目getting-started-with-javascript里面的文件。
-2. 你也可以添加一张图片或一个文件。
+进入到my_project下的getting-started-with-javascript文件夹。
+
+1. 你可以修改getting-started-with-javascript里面的文件。
+2. 你也可以添加任意格式的图片或文件。
 
 #### 3. 第一次查看你改动的文件
+
+回到终端窗口。
 
 ```
 // 确保你当前的终端进入到了项目getting-started-with-javascript
@@ -106,13 +112,13 @@ git push origin master
 ```
 
 注意：
-因为git@github.com:xugy0926/getting-started-with-javascript.git项目是我的，所以你推送一定会失败。
-如果你想推送成功，你可以尝试在github上自己新建一个项目来试验上面的动作。
+因为getting-started-with-javascript.git项目是我的，所以你推送一定会失败。
+如果你想推送成功，你可以参考步骤6，尝试在github上自己新建一个项目来试验上面的动作。
 
 #### 6. 第一次在github上创建一个项目
 
-进入github.com，点击new repository
+进入github.com，点击[new repository]。
 
 ![](https://raw.githubusercontent.com/wiki/xugy0926/getting-started-with-javascript/new-repository.png)
 
-项目创建以后，你可以用你自己的项目重复1-5的步骤。
+项目创建以后，你可以用你自己的项目重复步骤1-5的操作。
