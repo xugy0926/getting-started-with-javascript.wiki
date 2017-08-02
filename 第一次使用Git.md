@@ -63,6 +63,12 @@ git clone git@github.com:xugy0926/getting-started-with-javascript.git
 
 克隆成功后，在文件夹my_project下就会有一个项目文件夹getting-started-with-javascript。
 
+如果你clone项目时出现下面的错误提示
+```
+Warning: Permanently added the RSA host key for IP address '#{Some IP address}' to the list of known hosts.
+```
+请参考https://help.github.com/articles/connecting-to-github-with-ssh/
+
 #### 2. 第一次改动
 
 1. 你可以修改getting-started-with-javascript里面的文件。
