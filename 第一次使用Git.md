@@ -118,8 +118,8 @@ Windows终端输入cd指令即可。
 ```
 
 注意：
-因为getting-started-with-javascript.git项目是我的，所以你推送一定会失败。
-如果你想推送成功，你可以参考步骤6，尝试在github上自己新建一个项目来试验上面的动作。
+ - 因为getting-started-with-javascript.git项目是我的，所以你推送一定会失败。如果你想推送成功，你可以参考步骤6，尝试在github上自己新建一个项目来试验上面的动作。
+ - 第一次推送，会提示输入github的账号和密码。 
 
 #### 6. 第一次在github上创建一个项目
 
