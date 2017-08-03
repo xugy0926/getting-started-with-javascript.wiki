@@ -82,6 +82,10 @@ Warning: Permanently added the RSA host key for IP address '#{Some IP address}' 
 1. 你可以修改getting-started-with-javascript里面的文件。
 2. 你也可以添加任意格式的图片或文件。
 
+[Tip]
+在Mac终端输入pwd指令可以查看当前的全路径，依据这个全路径再通过finder找到你的文件夹。
+Windows终端输入cd指令即可。
+
 #### 3. 第一次查看你改动的文件
 
 回到终端窗口。
