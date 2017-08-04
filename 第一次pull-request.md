@@ -45,7 +45,7 @@ git clone <your project url>
 #### 4. 查看状态
 
 查看修改状态，每个人只能有一个增加的json文件。否则，你最终pull request到我这，我会拒绝你的请求的。
-![](https://raw.githubusercontent.com/wiki/xugy0926/getting-started-with-javascript/my-fork.png)
+![](https://raw.githubusercontent.com/wiki/xugy0926/getting-started-with-javascript/git-status.png)
 
 ```
 git stauts
