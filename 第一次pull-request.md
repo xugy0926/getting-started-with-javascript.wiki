@@ -3,7 +3,7 @@
 当我们要协同工作的时候。一定会有一个人先建立一个新项目（命名为项目A），其他开发者会fork项目A到各自的仓库。现在有一个人从项目A fork过来的项目（命名为项目B）。这个工程师就会把项目B clone到本地开始工作，然后把修改提交并推送到远程的项目B。
 工作完成后，这个工程师就想把自己提交到项目B的内容合并到项目A里，怎么办呢？这时就要发起一次pull request。
 
-下面就教你怎么操作pull request。在进行操作之前，请先看一下项目words-from-the-heart的项目说明。 https://github.com/xugy0926/words-from-the-heart。
+下面就教你怎么操作pull request。在进行操作之前，请先看一下项目[words-from-the-heart](https://github.com/xugy0926/words-from-the-heart)的项目说明。 
 
 通过下面的操作，我希望我们一起完成一件有意思的事情。
 
