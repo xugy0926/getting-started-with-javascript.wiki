@@ -61,13 +61,16 @@ git push origin master
 
 #### 7. 发起pull request
 
-在github中，进入你words-from-the-heart的项目发起pull request。
+在github中，进入你words-from-the-heart的项目发起pull request, 点击【New pull request】。
 
 ![](https://raw.githubusercontent.com/wiki/xugy0926/getting-started-with-javascript/pull-request-1.png)
 
-创建pull request
+点击【Create pull request】
 
 ![](https://raw.githubusercontent.com/wiki/xugy0926/getting-started-with-javascript/pull-request-2.png)
+
+点击【Create pull request】
+
 ![](https://raw.githubusercontent.com/wiki/xugy0926/getting-started-with-javascript/pull-request-3.png)
 
 看到下面的页面，就说明你pull request成功了
