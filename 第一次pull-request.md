@@ -36,9 +36,9 @@ git clone <your project url>
 
 #### 3. 修改文件
 
-1. 在words-from-the-heart文件夹，copy一份tamplete.json文件。
-2. 把文件名改成你的名字，比如：xugaoyang.json（千万别直接改我的tamplete.json，我会拒绝你的pull request请求的）
-2. 修改xugaoyang.json里的内容。分别是头像链接，姓名，心里话。
+1. 在words-from-the-heart文件夹，添加一个json格式文件，文件命名为你的名字。比如:xugaoyang.json。其实，你可以拷贝template.json后再修改你拷贝的文件名即可。（千万别直接改我的template.json，也别修改其他任何文件，否则我会拒绝你的pull request请求的）
+2. 修改xugaoyang.json里的内容。文件里有三个内容需要填写：头像链接，姓名，心里话。只修改双引号里面的内容即可。
+3. 头像链接如何获取？你需要把头像上传到网上，我介绍一款图床给你，把图片上传到图床上，就能拿到一个url。https://toolinbox.net/iPic/
 
 修改说明在[words-from-the-heart](https://github.com/xugy0926/words-from-the-heart)项目中也有说明。
 
