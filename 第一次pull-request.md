@@ -31,7 +31,7 @@ fork成功，在你的github主页会多出一个项目words-from-the-heart。�
 
 ```
 // 用https的url
-git clone <your project url>
+> git clone <your project url>
 ```
 
 #### 3. 修改文件
@@ -40,7 +40,7 @@ git clone <your project url>
 2. 修改xugaoyang.json里的内容。文件里有三个内容需要填写：头像链接，姓名，心里话。只修改双引号里面的内容即可。
 3. 头像链接如何获取？你需要把头像上传到网上，我介绍一款图床给你，把图片上传到图床上，就能拿到一个url。https://toolinbox.net/iPic/
 
-修改说明在[words-from-the-heart](https://github.com/xugy0926/words-from-the-heart)项目中也有说明。
+关于图床，事实上QQ空间，百度云盘，微博都可以成为你放图片的地方，只要你懂怎么拿到url即可。
 
 #### 4. 查看状态
 
@@ -49,7 +49,7 @@ git clone <your project url>
 ![](https://raw.githubusercontent.com/wiki/xugy0926/getting-started-with-javascript/git-status.png)
 
 ```
-git stauts
+> git stauts
 ```
 
 #### 5. 添加修改
@@ -66,7 +66,7 @@ git stauts
 #### 7. 推送到远程
 
 ```
-git push origin master
+> git push origin master
 ``` 
 
 #### 8. 发起pull request
