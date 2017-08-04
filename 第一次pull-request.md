@@ -33,11 +33,11 @@ git clone <your project url>
 
 #### 3. 修改文件
 
-请参考项目words-from-the-heart README.md的说明文档来修改。
-
 1. 在words-from-the-heart文件夹，copy一份tamplete.json文件。
 2. 把文件名改成你的名字，比如：xugaoyang.json（千万别直接改我的tamplete.json，我会拒绝你的pull request请求的）
 2. 修改xugaoyang.json里的内容。分别是头像链接，姓名，心里话。
+
+修改说明在[words-from-the-heart](https://github.com/xugy0926/words-from-the-heart)项目中也有说明。
 
 #### 4. 添加修改
 
