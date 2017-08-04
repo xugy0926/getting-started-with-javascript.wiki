@@ -44,7 +44,7 @@ fork成功，在你的github主页会多出一个项目words-from-the-heart。�
 
 #### 4. 查看状态
 
-查看修改状态，每个人只能有一个增加的json文件。否则，你最后会拒绝你的pull request请求。
+查看修改状态，每个人只能有一个增加的json文件。否则，我最后会拒绝你的pull request请求。
 
 ![](https://raw.githubusercontent.com/wiki/xugy0926/getting-started-with-javascript/git-status.png)
 
