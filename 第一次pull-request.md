@@ -44,31 +44,32 @@ git clone <your project url>
 
 #### 4. 查看状态
 
-查看修改状态，每个人只能有一个增加的json文件。否则，你最终pull request到我这，我会拒绝你的请求的。
+查看修改状态，每个人只能有一个增加的json文件。否则，你最后会拒绝你的pull request请求。
+
 ![](https://raw.githubusercontent.com/wiki/xugy0926/getting-started-with-javascript/git-status.png)
 
 ```
 git stauts
 ```
 
-#### 4. 添加修改
+#### 5. 添加修改
 
 ```
 > git add -A
 ```
 
-#### 5. 提交修改
+#### 6. 提交修改
 
 ```
 > git commit -m "你的提交说明"
 ```
-#### 6. 推送到远程
+#### 7. 推送到远程
 
 ```
 git push origin master
 ``` 
 
-#### 7. 发起pull request
+#### 8. 发起pull request
 
 在github中，进入你words-from-the-heart的项目发起pull request, 选择【Pull requests】标签，点击【New pull request】。
 
