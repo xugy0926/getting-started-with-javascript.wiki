@@ -9,7 +9,7 @@
 
 #### 1. fork项目words-from-the-heart
 
-在项目https://github.com/xugy0926/words-from-the-heart页面，点击【fork】。
+在项目 [words-from-the-heart](https://github.com/xugy0926/words-from-the-heart) 页面，点击【fork】。
 
 ![](https://raw.githubusercontent.com/wiki/xugy0926/getting-started-with-javascript/fork.png)
 
