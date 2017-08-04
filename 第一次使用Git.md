@@ -117,9 +117,22 @@ Windows终端输入cd指令即可。
 > git push origin master
 ```
 
-注意：
- - 因为getting-started-with-javascript.git项目是我的，所以你推送一定会失败。如果你想推送成功，你可以参考步骤6，尝试在github上自己新建一个项目来试验上面的动作。
- - 第一次推送，会提示输入github的账号和密码。 
+【注意】
+1. 因为getting-started-with-javascript.git项目是我的，所以你推送一定会失败。如果你想推送成功，你可以参考步骤6，尝试在github上自己新建一个项目来试验上面的动作。
+
+2. 第一次往自己的项目推送时，会提示输入github的账号和密码。你只要按照提示来操作即可。
+
+![](https://raw.githubusercontent.com/wiki/xugy0926/getting-started-with-javascript/password-request.png) 
+
+```
+// 设置你注册的github的邮箱
+git config --global user.email "you@example.com"
+
+// 设置你注册的github的用户名
+git config --global user.name "your name"
+```
+
+设置完上面后，再进行`git push origin master`。
 
 #### 6. 第一次在github上创建一个项目
 
