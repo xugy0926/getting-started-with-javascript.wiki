@@ -1,0 +1,69 @@
+还记得上一篇的第一次使用git吗？这一次我们发起一次pull request。
+
+当我们要协同工作的时候。一定会有一个人先建立一个新项目（命名为项目A），其他开发者会fork项目A到各自的仓库。现在有一个人从项目A fork过来的项目（命名为项目B）。这个工程师就会把项目B clone到本地开始工作，然后把修改提交并推送到远程的项目B。
+工作完成后，这个工程师就想把自己提交到项目B的内容合并到项目A里，怎么办呢？这时就要发起一次pull request。
+
+下面就教你怎么操作pull request。在进行操作之前，请先看一下项目words-from-the-heart的项目说明。 https://github.com/xugy0926/words-from-the-heart。
+
+通过下面的操作，我希望我们一起完成一件有意思的事情。
+
+#### 1. fork项目words-from-the-heart
+
+在项目https://github.com/xugy0926/words-from-the-heart页面，点击【fork】。
+
+![](https://raw.githubusercontent.com/wiki/xugy0926/getting-started-with-javascript/fork.png)
+
+正在fork时，你会看到这个页面
+
+![](https://raw.githubusercontent.com/wiki/xugy0926/getting-started-with-javascript/forking.png)
+
+#### 2. clone项目到本地
+
+fork成功，在你的github主页会多出一个项目words-from-the-heart。请注意，这个words-from-the-heart项目已经明确是你自己的。
+
+![](https://raw.githubusercontent.com/wiki/xugy0926/getting-started-with-javascript/my-fork.png)
+
+这时，你就可以clone你的words-from-the-heart。因为是你的words-from-the-heart项目，请把下面<your project url>替换成你的项目url。
+
+```
+git clone <your project url>
+```
+
+#### 3. 修改文件
+
+请参考项目words-from-the-heart README.md的说明文档来修改。
+
+#### 4. 添加修改
+
+```
+> git add -A
+```
+
+#### 5. 提交修改
+
+```
+> git commit -m "你的提交说明"
+```
+#### 6. 推送到远程
+
+```
+git push origin master
+``` 
+
+#### 7. 发起pull request
+
+在github中，进入你words-from-the-heart的项目发起pull request。
+
+![](https://raw.githubusercontent.com/wiki/xugy0926/getting-started-with-javascript/pull-request-1.png)
+
+创建pull request
+
+![](https://raw.githubusercontent.com/wiki/xugy0926/getting-started-with-javascript/pull-request-2.png)
+![](https://raw.githubusercontent.com/wiki/xugy0926/getting-started-with-javascript/pull-request-3.png)
+
+看到下面的页面，就说明你pull request成功了
+
+![](https://raw.githubusercontent.com/wiki/xugy0926/getting-started-with-javascript/pull-request-4.png)
+
+
+
