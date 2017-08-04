@@ -65,5 +65,8 @@ git push origin master
 
 ![](https://raw.githubusercontent.com/wiki/xugy0926/getting-started-with-javascript/pull-request-4.png)
 
+## 结束语
 
+1. 我会把你们的提交merge到我的项目中。
+2. 所有数据将做成一个页面供我们一起留念。
 
