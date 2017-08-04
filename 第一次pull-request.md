@@ -27,7 +27,10 @@ fork成功，在你的github主页会多出一个项目words-from-the-heart。�
 
 这时，你就可以clone你的words-from-the-heart。因为是你的words-from-the-heart项目，请把下面<your project url>替换成你的项目url。
 
+![](https://raw.githubusercontent.com/wiki/xugy0926/getting-started-with-javascript/words-from-the-heart-url.png)
+
 ```
+// 用https的url
 git clone <your project url>
 ```
 
