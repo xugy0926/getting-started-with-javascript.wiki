@@ -142,6 +142,8 @@ git config --global user.name "your name"
 
 项目创建以后，你可以用你自己的项目重复步骤1-5的操作。
 
+最终进行`git push origin master`后，提示信息显示`Everything up-to-date`。就表面你的推送成功了。
+
 ## 结束语
 
 如果前面的步骤你都走通了，说明你对于Git最基本的操作已经可以搞定了。
