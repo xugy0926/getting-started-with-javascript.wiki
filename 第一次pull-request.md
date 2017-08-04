@@ -63,7 +63,7 @@ git push origin master
 
 在github中，进入你words-from-the-heart的项目发起pull request, 选择【Pull requests】标签，点击【New pull request】。
 
-![](https://raw.githubusercontent.com/wiki/xugy0926/getting-started-with-javascript/fork.png)
+![](https://raw.githubusercontent.com/wiki/xugy0926/getting-started-with-javascript/my-fork.png)
 
 点击【Create pull request】
 
