@@ -78,7 +78,12 @@ Warning: Permanently added the RSA host key for IP address '#{Some IP address}' 
 
 #### 2. 第一次改动
 
-进入到my_project下的getting-started-with-javascript文件夹。
+通过图形界面进入到my_project下的getting-started-with-javascript文件夹。
+
+1. 你可以修改getting-started-with-javascript里面的文件。
+2. 你也可以添加任意格式的图片或文件。
+
+[Tip: 如何在终端快速打开当前文件夹图形界面]
 
 ```
 // mac终端快速打开getting-started-with-javascript
@@ -90,9 +95,6 @@ Warning: Permanently added the RSA host key for IP address '#{Some IP address}' 
 > cd getting-started-with-javascript
 > explorer .
 ```
-
-1. 你可以修改getting-started-with-javascript里面的文件。
-2. 你也可以添加任意格式的图片或文件。
 
 [Tip: 查看当前的全路径]
 
