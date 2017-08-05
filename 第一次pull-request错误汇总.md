@@ -13,11 +13,11 @@
 
 [JSON wiki](https://zh.wikipedia.org/wiki/JSON)
 
-![](https://raw.githubusercontent.com/wiki/xugy0926/getting-started-with-javascript/pull-request-error/error-1.png)
+![](https://raw.githubusercontent.com/wiki/xugy0926/getting-started-with-javascript/pull-request-error/error-2.png)
 
 这张url是百度云盘的网页链接，想获取图片，要把鼠标放在图片上-> 右键 -> 复制图片地址
 
-![](https://raw.githubusercontent.com/wiki/xugy0926/getting-started-with-javascript/pull-request-error/error-1.png)
+![](https://raw.githubusercontent.com/wiki/xugy0926/getting-started-with-javascript/pull-request-error/error-3.png)
 
 avatar的值不要用![](...)这种格式，这种格式是markdown的格式。直接把（）里的https的url拿出来即可。
 
