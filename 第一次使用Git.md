@@ -49,6 +49,7 @@ Xcode的Command Line Tools安装成功后，Git也意味着安装成功了。
 
 #### 1. 第一次克隆一个项目到你的电脑上
 
+(在终端操作)
 ```
 // 创建一个工作用的文件夹，命名为my_project。这样做的目的是把你从git上下载下来的项目都规整到文件夹my_project里。
 > mkdir my_project 
