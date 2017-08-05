@@ -80,6 +80,12 @@ Warning: Permanently added the RSA host key for IP address '#{Some IP address}' 
 
 进入到my_project下的getting-started-with-javascript文件夹。
 
+```
+// 如果你再mac的中终端，可以快速打开getting-started-with-javascript
+> cd getting-started-with-javascript
+> open .
+```
+
 1. 你可以修改getting-started-with-javascript里面的文件。
 2. 你也可以添加任意格式的图片或文件。
 
