@@ -1,4 +1,6 @@
-#### 错误汇总
+## 错误汇总
+
+#### 错误1
 
 ![](https://raw.githubusercontent.com/wiki/xugy0926/getting-started-with-javascript/pull-request-error/error-1.png)
 
@@ -13,9 +15,13 @@
 
 [JSON wiki](https://zh.wikipedia.org/wiki/JSON)
 
+#### 错误2
+
 ![](https://raw.githubusercontent.com/wiki/xugy0926/getting-started-with-javascript/pull-request-error/error-2.png)
 
 这张url是百度云盘的网页链接，想获取图片，要把鼠标放在图片上-> 右键 -> 复制图片地址
+
+#### 错误3
 
 ![](https://raw.githubusercontent.com/wiki/xugy0926/getting-started-with-javascript/pull-request-error/error-3.png)
 
