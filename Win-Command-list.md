@@ -20,7 +20,7 @@
 ----|----|----
 mkdir|创建一个目录          |mkdir folder_name
 rmdir|删除一个目录          |rmdir folder_name
-xcopy|复制文件夹            |xcopy D:\folder1 D:\folder2
+xcopy|复制文件夹的内容到另一个文件夹    |xcopy D:\folder1 D:\folder2
 cd   | 改变当前目录         |cd folder_name
 pwd  |显示当前目录的全路径   | pwd
 dir  |显示当前目录的所有文件 | dir
