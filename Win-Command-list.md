@@ -10,15 +10,15 @@
 ----|----|----
 mkdir|创建一个目录          |mkdir folder_name
 rmdir|删除一个目录          |rmdir folder_name
-mvdir|移动或重命名一个目录   |mvdir dir1 dir2
+xcopy|复制文件夹            |xcopy D:\folder1 D:\folder2
 cd   | 改变当前目录         |cd folder_name
 pwd  |显示当前目录的全路径   | pwd
-dir   |显示当前目录的所有文件 | dir
+dir  |显示当前目录的所有文件 | dir
 
 ##### 文件操作
 
 命令名|功能|举例
 ----|----|----
-cp | 赋值文件或目录| cp file1 file2
+copy | 赋值文件或目录| copy D:\file1.txt D:\file2.txt
 del | 删除文件或目录| del file_name
 mv | 修改文件名或目录 | rm file_name
