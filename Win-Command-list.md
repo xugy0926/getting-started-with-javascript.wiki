@@ -20,6 +20,5 @@ dir   |显示当前目录的所有文件 | dir
 命令名|功能|举例
 ----|----|----
 cp | 赋值文件或目录| cp file1 file2
-rm | 删除文件或目录| rm file_name
+del | 删除文件或目录| del file_name
 mv | 修改文件名或目录 | rm file_name
-open | 打开文件或文件夹 | open file_name / open .
