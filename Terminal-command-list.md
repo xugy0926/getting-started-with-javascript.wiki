@@ -1,3 +1,5 @@
+这些命令是初学者经常要用到的指令，请熟记。
+
 ##### 目录操作
 
 命令名|功能|举例
@@ -8,7 +10,6 @@ mvdir|移动或重命名一个目录   |mvdir dir1 dir2
 cd   | 改变当前目录         |cd folder_name
 pwd  |显示当前目录的全路径   | pwd
 ls   |显示当前目录的所有文件 | ls / ls -la
-dircmp | 比较两个目录的文件内容 | dircmp dir1 dir2
 
 ##### 文件操作
 
