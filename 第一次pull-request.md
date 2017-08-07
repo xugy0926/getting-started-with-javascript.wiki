@@ -54,7 +54,7 @@ fork成功，在你的github主页会多出一个项目words-from-the-heart。�
 ![](https://raw.githubusercontent.com/wiki/xugy0926/getting-started-with-javascript/git-status.png)
 
 ```
-> git stauts
+> git status
 ```
 
 #### 5. 添加修改
